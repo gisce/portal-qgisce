@@ -192,7 +192,7 @@
                                         <span data-i18n="statusStable">Estable / Actual</span>
                                     </span>
                                 </td>
-                                <td class="px-6 py-4 text-[15px] text-slate">QGIS 3.34 (mín.)</td>
+                                <td class="px-6 py-4 text-[15px] text-slate">QGIS 3.34</td>
                             </tr>
                         </tbody>
                     </table>
@@ -239,6 +239,22 @@
                             <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
                             <span data-i18n="featureNodes">El catálogo de capas se reconstruye automáticamente.</span>
                         </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
+                            <span data-i18n="featureTools">Al reabrir un proyecto, se recupera la conexión de las capas gestionadas.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
+                            <span data-i18n="featureLogging">El catálogo se actualiza con las capas vigentes en el ERP.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
+                            <span data-i18n="featureWarning">Se conservan los temas de mapa.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
+                            <span data-i18n="featureWidgets">Se conservan las composiciones de impresión.</span>
+                        </li>
                     </ul>
                 </div>
 
@@ -253,11 +269,19 @@
                     <ul class="text-[16px] text-slate leading-[1.5] flex-grow space-y-3 list-none p-0 m-0">
                         <li class="flex items-start gap-3">
                             <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureDatabase">Al recargar el catálogo se conservan el orden de las capas, los mapas base, las leyendas, los temas, las composiciones de impresión y los ajustes de digitalización.</span>
+                            <span data-i18n="featureDatabase">Se mantienen el orden de las capas y los mapas base al recargar el catálogo.</span>
                         </li>
                         <li class="flex items-start gap-3">
                             <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
                             <span data-i18n="featureForms">Se mejora el manejo de errores al guardar cambios en el ERP.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
+                            <span data-i18n="featureDependencies">Se mantienen las leyendas al reconstruir el catálogo.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
+                            <span data-i18n="featureNextgis">Se conservan los ajustes de digitalización.</span>
                         </li>
                     </ul>
                 </div>
@@ -328,20 +352,10 @@
                                         </td>
                                     </tr>
                                     <tr class="border-t border-sage-mist bg-sheet-white">
-                                        <td class="px-4 py-4 text-[15px] font-medium text-bark">QGIS 4.4.0 — <span data-i18n="latestQgis">última estable; compatibilidad con QGisce no verificada</span></td>
+                                        <td class="px-4 py-4 text-[15px] font-medium text-bark">QGIS 4.4.0 — compatibilidad con QGisce no verificada</td>
                                         <td class="px-4 py-4 text-[15px] text-slate" data-i18n="officialInstaller">Instalador Oficial (.msi)</td>
                                         <td class="px-4 py-4">
                                             <a href="https://download.qgis.org/downloads/QGIS-OSGeo4W-4.4.0-1.msi" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-canopy text-canopy px-[16px] py-[8px] rounded-btn text-[13px] font-medium hover:bg-canopy hover:text-white transition-colors bg-transparent">
-                                                <i data-lucide="external-link" class="w-4 h-4"></i>
-                                                <span data-i18n="downloadQgis">Bajar de QGIS</span>
-                                            </a>
-                                        </td>
-                                    </tr>
-                                    <tr class="border-t border-sage-mist bg-sheet-white">
-                                        <td class="px-4 py-4 text-[15px] font-medium text-bark">QGIS v3.34.5</td>
-                                        <td class="px-4 py-4 text-[15px] text-slate" data-i18n="officialInstaller">Instalador Oficial (.msi)</td>
-                                        <td class="px-4 py-4">
-                                            <a href="https://www.qgis.org/downloads/windows/QGIS-OSGeo4W-3.34.5-1.msi" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-canopy text-canopy px-[16px] py-[8px] rounded-btn text-[13px] font-medium hover:bg-canopy hover:text-white transition-colors bg-transparent">
                                                 <i data-lucide="external-link" class="w-4 h-4"></i>
                                                 <span data-i18n="downloadQgis">Bajar de QGIS</span>
                                             </a>
@@ -668,14 +682,14 @@ EOF</code>
     <script>
         const translations = {
             es: {
-                latestQgis: 'última estable; compatibilidad con QGisce no verificada', pageTitle: 'Portal de Descargas QGisce - GISCE', latestVersion: 'Última versión disponible:', compatibleWith: 'QGIS mínimo: 3.34',
+                pageTitle: 'Portal de Descargas QGisce - GISCE', latestVersion: 'Última versión disponible:', compatibleWith: 'QGIS mínimo: 3.34',
                 navNews: 'Novedades', navInstall: 'Instalación', navContact: 'Contacto', languageLabel: 'Idioma', support: 'Soporte',
                 updateAvailable: 'Actualización Disponible', heroTitle: 'Portal de Descargas QGisce', heroDescription: 'Repositorio oficial de versiones para la integración QGIS-GISCE. Accede a las herramientas, correcciones y mejoras de rendimiento más recientes.', downloadVersion: 'Descargar v1.2.11',
                 changelog: 'Registro de cambios', versionNews: 'Novedades de la versión v1.2.11',
                 versionTableTitle: 'Últimas Versiones Disponibles', thVersion: 'Versión', thStatus: 'Estado', thCompatibility: 'Compatibilidad', statusStable: 'Estable / Actual',
                 observability: "Formularios y sincronización", featureSentry: "Se corrigen casos en los que no se abría el formulario de un elemento recién creado en la sesión por un error al cargar un proyecto genérico de QGIS guardado anteriormente.", featureSession: "Al reabrir un proyecto, la edición de las capas gestionadas espera a que termine la sincronización.",
-                bugfixes: "Proyectos y catálogo", featureGeometry: "Los proyectos nuevos ya no necesitan plantilla: usan el sistema de coordenadas del ERP.", featureNodes: "El catálogo de capas se reconstruye automáticamente.",
-                performance: "Configuración y guardado", featureDatabase: "Al recargar el catálogo se conservan el orden de las capas, los mapas base, las leyendas, los temas, las composiciones de impresión y los ajustes de digitalización.", featureForms: "Se mejora el manejo de errores al guardar cambios en el ERP.",
+                bugfixes: "Proyectos y catálogo", featureGeometry: "Los proyectos nuevos ya no necesitan plantilla: usan el sistema de coordenadas del ERP.", featureNodes: "El catálogo de capas se reconstruye automáticamente.", featureTools: "Al reabrir un proyecto, se recupera la conexión de las capas gestionadas.", featureLogging: "El catálogo se actualiza con las capas vigentes en el ERP.", featureWarning: "Se conservan los temas de mapa.", featureWidgets: "Se conservan las composiciones de impresión.",
+                performance: "Configuración y guardado", featureDatabase: "Se mantienen el orden de las capas y los mapas base al recargar el catálogo.", featureForms: "Se mejora el manejo de errores al guardar cambios en el ERP.", featureDependencies: "Se mantienen las leyendas al reconstruir el catálogo.", featureNextgis: "Se conservan los ajustes de digitalización.",
                 installDownloads: 'Instalación y descargas', choosePlatform: 'Elige tu plataforma', mainPackages: 'Paquetes Principales',
                 thComponent: 'Componente', thType: 'Tipo', thLink: 'Enlace',
                 executable: 'Ejecutable (.exe)', download: 'Descargar', officialInstaller: 'Instalador Oficial (.msi)', downloadQgis: 'Bajar de QGIS',
@@ -718,14 +732,14 @@ EOF</code>
                 footerDescription: 'Herramienta de integración oficial entre el entorno geográfico QGIS y el ERP GISCE.', copyright: '© 2026 GISCE-TI, S.L. Todos los derechos reservados.', technicalSupport: 'Soporte Técnico', supportQuestion: '¿Necesita soporte o ha encontrado algún error en el sistema?', openSac: 'Abra un SAC enviando un correo a:', supportNote: '* Por favor, adjunte capturas de pantalla o el registro de errores de QGIS.'
             },
             ca: {
-                latestQgis: 'última estable; compatibilitat amb QGisce no verificada', pageTitle: 'Portal de Descàrregues QGisce - GISCE', latestVersion: 'Última versió disponible:', compatibleWith: 'QGIS mínim: 3.34',
+                pageTitle: 'Portal de Descàrregues QGisce - GISCE', latestVersion: 'Última versió disponible:', compatibleWith: 'QGIS mínim: 3.34',
                 navNews: 'Novetats', navInstall: 'Instal·lació', navContact: 'Contacte', languageLabel: 'Idioma', support: 'Suport',
                 updateAvailable: 'Actualització disponible', heroTitle: 'Portal de Descàrregues QGisce', heroDescription: 'Repositori oficial de versions per a la integració QGIS-GISCE. Accedeix a les eines, correccions i millores de rendiment més recents.', downloadVersion: 'Descarrega la v1.2.11',
                 changelog: 'Registre de canvis', versionNews: 'Novetats de la versió v1.2.11',
                 versionTableTitle: 'Últimes Versions Disponibles', thVersion: 'Versió', thStatus: 'Estat', thCompatibility: 'Compatibilitat', statusStable: 'Estable / Actual',
                 observability: "Formularis i sincronització", featureSentry: "Es corregeixen casos en què no s’obria el formulari d’un element acabat de crear a la sessió per un error en carregar un projecte genèric de QGIS desat anteriorment.", featureSession: "En reobrir un projecte, l’edició de les capes gestionades espera que acabi la sincronització.",
-                bugfixes: "Projectes i catàleg", featureGeometry: "Els projectes nous ja no necessiten plantilla: fan servir el sistema de coordenades de l’ERP.", featureNodes: "El catàleg de capes es reconstrueix automàticament.",
-                performance: "Configuració i desament", featureDatabase: "En recarregar el catàleg es conserven l’ordre de les capes, els mapes base, les llegendes, els temes, les composicions d’impressió i els ajustos de digitalització.", featureForms: "Es millora la gestió d’errors en desar canvis a l’ERP.",
+                bugfixes: "Projectes i catàleg", featureGeometry: "Els projectes nous ja no necessiten plantilla: fan servir el sistema de coordenades de l’ERP.", featureNodes: "El catàleg de capes es reconstrueix automàticament.", featureTools: "En reobrir un projecte, es recupera la connexió de les capes gestionades.", featureLogging: "El catàleg s’actualitza amb les capes vigents a l’ERP.", featureWarning: "Es conserven els temes de mapa.", featureWidgets: "Es conserven les composicions d’impressió.",
+                performance: "Configuració i desament", featureDatabase: "Es mantenen l’ordre de les capes i els mapes base en recarregar el catàleg.", featureForms: "Es millora la gestió d’errors en desar canvis a l’ERP.", featureDependencies: "Es mantenen les llegendes en reconstruir el catàleg.", featureNextgis: "Es conserven els ajustos de digitalització.",
                 installDownloads: 'Instal·lació i descàrregues', choosePlatform: 'Tria la teva plataforma', mainPackages: 'Paquets Principals',
                 thComponent: 'Component', thType: 'Tipus', thLink: 'Enllaç',
                 executable: 'Executable (.exe)', download: 'Descarrega', officialInstaller: 'Instal·lador oficial (.msi)', downloadQgis: 'Descarrega de QGIS',
