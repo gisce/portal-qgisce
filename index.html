@@ -524,7 +524,7 @@
                                 <div class="bg-sheet-white border border-sage-mist rounded-input p-4 overflow-x-auto code-scroll">
                                     <code class="text-[14px] text-bark font-mono whitespace-pre block">cat &lt;&lt;EOF | sudo tee /etc/apt/sources.list.d/qgis.sources
 Types: deb deb-src
-URIs: https://qgis.org/ubuntu
+URIs: https://qgis.org/ubuntu-ltr
 Suites: $(lsb_release -cs)
 Architectures: amd64
 Components: main
@@ -534,9 +534,16 @@ EOF</code>
                             </div>
 
                             <div>
-                                <p class="text-[15px] text-slate mb-3" data-i18n-html="ubuntuStep5"><strong>Paso 5: Instalar el programa</strong> — Por último, dile a tu equipo que descargue e instale QGIS copiando y pegando este comando:</p>
+                                <p class="text-[15px] text-slate mb-3" data-i18n-html="ubuntuStep5"><strong>Paso 5: Instalar el programa</strong> — Copia todo este bloque para instalar la última versión 3.44 disponible para tu Ubuntu. Si no está disponible, no se instalará otra versión:</p>
                                 <div class="bg-sheet-white border border-sage-mist rounded-input p-4 overflow-x-auto code-scroll mb-3">
-                                    <code class="text-[14px] text-bark whitespace-nowrap font-mono">sudo apt update && sudo apt install qgis qgis-plugin-grass -y</code>
+                                    <code class="text-[14px] text-bark whitespace-pre block font-mono">sudo apt update &amp;&amp;
+version=$(apt-cache madison qgis | awk -F ' *[|] *' '$2 ~ /^([0-9]+:)?3[.]44[.][0-9]/ {print $2}' | sort -V | tail -n 1) &amp;&amp;
+if [ -n "$version" ]; then
+  sudo apt install "qgis=$version" "qgis-plugin-grass=$version"
+else
+  echo "QGIS 3.44 LTR not available; installation cancelled." &gt;&amp;2
+  false
+fi</code>
                                 </div>
                                 <p class="text-[15px] text-slate" data-i18n="ubuntuStep5Note">¡Listo! Dependiendo de tu conexión a internet, este último paso puede tardar un par de minutos. Cuando termine y vuelva a aparecer tu nombre de usuario en la terminal, ya podrás cerrar la ventana, buscar QGIS en tu menú de aplicaciones y abrirlo.</p>
                             </div>
@@ -697,7 +704,7 @@ EOF</code>
                 ubuntuStep2: '<strong>Paso 2: Instalar herramientas necesarias</strong> — Copia el siguiente texto, pégalo en la terminal y presiona <strong>Enter</strong>. <em>(Es posible que te pida tu contraseña de usuario; al escribirla no se verán asteriscos, es normal. Escríbela y presiona Enter)</em>.',
                 ubuntuStep3: '<strong>Paso 3: Añadir la clave de seguridad de QGIS</strong> — Copia y pega estas dos líneas, una por una, presionando <strong>Enter</strong> después de cada una:',
                 ubuntuStep4: '<strong>Paso 4: Conectar con el servidor oficial</strong> — Copia <strong>todo este bloque</strong> de texto de una sola vez, pégalo en la terminal y presiona <strong>Enter</strong>. Esto configurará tu equipo automáticamente:',
-                ubuntuStep5: '<strong>Paso 5: Instalar el programa</strong> — Por último, dile a tu equipo que descargue e instale QGIS copiando y pegando este comando:',
+                ubuntuStep5: '<strong>Paso 5: Instalar el programa</strong> — Copia todo este bloque para instalar la última versión 3.44 disponible para tu Ubuntu. Si no está disponible, no se instalará otra versión:',
                 ubuntuStep5Note: '¡Listo! Dependiendo de tu conexión a internet, este último paso puede tardar un par de minutos. Cuando termine y vuelva a aparecer tu nombre de usuario en la terminal, ya podrás cerrar la ventana, buscar QGIS en tu menú de aplicaciones y abrirlo.',
                 pluginGuideUbuntu: 'Guía de Instalación del QGisce Plugin vía (.zip)',
                 ubuntuPluginStep1: 'Paso 1: Preparar el archivo',
@@ -747,7 +754,7 @@ EOF</code>
                 ubuntuStep2: '<strong>Pas 2: Instal·lar eines necessàries</strong> — Copia el següent text, enganxa\'l a la terminal i prem <strong>Enter</strong>. <em>(És possible que et demani la contrasenya d\'usuari; en escriure-la no es veuran asteriscos, és normal. Escriu-la i prem Enter)</em>.',
                 ubuntuStep3: '<strong>Pas 3: Afegir la clau de seguretat de QGIS</strong> — Copia i enganxa aquestes dues línies, una per una, prement <strong>Enter</strong> després de cadascuna:',
                 ubuntuStep4: '<strong>Pas 4: Connectar amb el servidor oficial</strong> — Copia <strong>tot aquest bloc</strong> de text d\'una sola vegada, enganxa\'l a la terminal i prem <strong>Enter</strong>. Això configurarà el teu equip automàticament:',
-                ubuntuStep5: '<strong>Pas 5: Instal·lar el programa</strong> — Finalment, digues al teu equip que descarregui i instal·li QGIS copiant i enganxant aquesta ordre:',
+                ubuntuStep5: '<strong>Pas 5: Instal·lar el programa</strong> — Copia tot aquest bloc per instal·lar la darrera versió 3.44 disponible per al teu Ubuntu. Si no està disponible, no se n’instal·larà cap altra:',
                 ubuntuStep5Note: 'Llest! Depenent de la teva connexió a internet, aquest últim pas pot trigar un parell de minuts. Quan acabi i torni a aparèixer el teu nom d\'usuari a la terminal, ja podràs tancar la finestra, buscar QGIS al teu menú d\'aplicacions i obrir-lo.',
                 pluginGuideUbuntu: 'Guia d\'Instal·lació del QGisce Plugin via (.zip)',
                 ubuntuPluginStep1: 'Pas 1: Preparar el fitxer',
