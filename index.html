@@ -172,7 +172,7 @@
             <!-- Tabla de versiones -->
             <div class="bg-sheet-white border border-sage-mist rounded-card overflow-hidden mb-12 shadow-sm">
                 <div class="px-6 py-5 border-b border-sage-mist">
-                    <h3 class="text-[16px] font-medium text-bark" data-i18n="versionTableTitle">Últimas Versiones Disponibles</h3>
+                    <h3 class="text-[16px] font-medium text-bark" data-i18n="versionTableTitle">Última versión disponible</h3>
                 </div>
                 <div class="overflow-x-auto">
                     <table class="w-full text-left">
@@ -251,6 +251,33 @@
                 </div>
 
             </div>
+            <details id="mejoras-anteriores" class="mt-8 bg-cream-paper border border-sage-mist rounded-card overflow-hidden">
+                <summary class="px-[32px] md:px-[48px] py-6 flex items-center justify-between gap-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-sheet-white border border-sage-mist rounded-btn flex items-center justify-center text-canopy shrink-0">
+                            <i data-lucide="archive" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-[18px] font-medium text-bark" data-i18n="previousHighlights">Mejoras destacadas de versiones anteriores</h3>
+                    </div>
+                    <i data-lucide="chevron-down" class="chevron w-5 h-5 text-slate shrink-0"></i>
+                </summary>
+                <div class="px-[32px] md:px-[48px] pb-8 border-t border-sage-mist pt-6">
+                    <ul class="list-disc pl-5 text-[15px] text-slate space-y-3">
+                        <li><span data-i18n="previousHighlight1">Creación de proyectos sin plantilla, con el sistema de coordenadas del ERP.</span> <span class="whitespace-nowrap">(v1.2.11)</span></li>
+                        <li><span data-i18n="previousHighlight2">Reconstrucción automática del catálogo de capas al abrir proyectos sin plantilla.</span> <span class="whitespace-nowrap">(v1.2.11)</span></li>
+                        <li><span data-i18n="previousHighlight3">Al reabrir un proyecto, se recupera la sincronización y se bloquea la edición hasta completar la carga.</span> <span class="whitespace-nowrap">(v1.2.11)</span></li>
+                        <li><span data-i18n="previousHighlight4">Se mantienen el orden de las capas y los mapas base al recargar el catálogo.</span> <span class="whitespace-nowrap">(v1.2.11)</span></li>
+                        <li><span data-i18n="previousHighlight5">Se conservan las leyendas y los temas de mapa al reconstruir el catálogo.</span> <span class="whitespace-nowrap">(v1.2.11)</span></li>
+                        <li><span data-i18n="previousHighlight6">Se conservan las composiciones de impresión al reconstruir el catálogo.</span> <span class="whitespace-nowrap">(v1.2.11)</span></li>
+                        <li><span data-i18n="previousHighlight7">Se mantienen los ajustes de digitalización al reconstruir el catálogo.</span> <span class="whitespace-nowrap">(v1.2.11)</span></li>
+                        <li><span data-i18n="previousHighlight8">Se mejora la gestión de errores al guardar cambios en el ERP.</span> <span class="whitespace-nowrap">(v1.2.11)</span></li>
+                        <li><span data-i18n="previousHighlight9">La limpieza automática ya no oculta los errores de sincronización.</span> <span class="whitespace-nowrap">(v1.2.10)</span></li>
+                        <li><span data-i18n="previousHighlight10">Se corrige un fallo provocado por un índice de campo obsoleto.</span> <span class="whitespace-nowrap">(v1.2.9)</span></li>
+                        <li><span data-i18n="previousHighlight11">Se evita un fallo cuando una herramienta no tiene nombre.</span> <span class="whitespace-nowrap">(v1.2.8)</span></li>
+                        <li><span data-i18n="previousHighlight12">Se corrigen nodos colgantes y errores de unicidad en las geometrías de topología.</span> <span class="whitespace-nowrap">(v1.2.7)</span></li>
+                    </ul>
+                </div>
+            </details>
         </div>
     </section>
 
@@ -657,7 +684,7 @@ fi</code>
                 navNews: 'Novedades', navInstall: 'Instalación', navContact: 'Contacto', languageLabel: 'Idioma', support: 'Soporte',
                 updateAvailable: 'Actualización Disponible', heroTitle: 'Portal de Descargas QGisce', heroDescription: 'Repositorio oficial de versiones para la integración QGIS-GISCE. Accede a las herramientas, correcciones y mejoras de rendimiento más recientes.', downloadVersion: 'Descargar v1.3.0',
                 changelog: 'Registro de cambios', versionNews: 'Novedades de la versión v1.3.0',
-                versionTableTitle: 'Últimas Versiones Disponibles', thVersion: 'Versión', thStatus: 'Estado', thCompatibility: 'Compatibilidad', statusStable: 'Estable / Actual',
+                versionTableTitle: 'Última versión disponible', thVersion: 'Versión', thStatus: 'Estado', thCompatibility: 'Compatibilidad', statusStable: 'Estable / Actual',
                 observability: "Compatibilidad con QGIS", featureSentry: "Compatibilidad con QGIS 3.44 LTR, manteniendo el soporte para QGIS 3.34.",
                 bugfixes: "Estabilidad del plugin", featureGeometry: "Correcciones de estabilidad al iniciar y desactivar QGISCE.",
                 performance: "Guardado en Linux", featureDatabase: "Se corrigen problemas al abrir el diálogo inicial para guardar un proyecto en Linux.",
@@ -673,6 +700,19 @@ fi</code>
                 winPluginStep1: '<strong>Limpieza previa</strong> <em>(en caso de tener una versión anterior)</em>: Desinstale el plugin actual desde el gestor. Elimine la carpeta <code>qgisce</code> en la ruta <code>%APPDATA%\\QGIS\\QGIS3\\profiles\\default\\python\\plugins\\</code> si existe.',
                 winPluginStep2: '<strong>Despliegue:</strong> Ejecute el archivo <code>.exe</code> descargado y siga las instrucciones.',
                 winPluginStep3: '<strong>Activación:</strong> Reinicie QGIS. Diríjase a <strong>Complementos > Administrar e instalar complementos</strong> y verifique que QGisce esté marcado como activo.',
+                previousHighlights: "Mejoras destacadas de versiones anteriores",
+                previousHighlight1: "Creación de proyectos sin plantilla, con el sistema de coordenadas del ERP.",
+                previousHighlight2: "Reconstrucción automática del catálogo de capas al abrir proyectos sin plantilla.",
+                previousHighlight3: "Al reabrir un proyecto, se recupera la sincronización y se bloquea la edición hasta completar la carga.",
+                previousHighlight4: "Se mantienen el orden de las capas y los mapas base al recargar el catálogo.",
+                previousHighlight5: "Se conservan las leyendas y los temas de mapa al reconstruir el catálogo.",
+                previousHighlight6: "Se conservan las composiciones de impresión al reconstruir el catálogo.",
+                previousHighlight7: "Se mantienen los ajustes de digitalización al reconstruir el catálogo.",
+                previousHighlight8: "Se mejora la gestión de errores al guardar cambios en el ERP.",
+                previousHighlight9: "La limpieza automática ya no oculta los errores de sincronización.",
+                previousHighlight10: "Se corrige un fallo provocado por un índice de campo obsoleto.",
+                previousHighlight11: "Se evita un fallo cuando una herramienta no tiene nombre.",
+                previousHighlight12: "Se corrigen nodos colgantes y errores de unicidad en las geometrías de topología.",
                 previousVersions: 'Versiones Anteriores',
                 zipPackage: 'Paquete ZIP (.zip)', installGuide: 'Guía de instalación', seeBelow: 'Ver siguiente punto',
                 ubuntuIntro: 'Sigue estos sencillos pasos para instalar la última versión de QGIS. Solo tendrás que copiar los comandos que están en los recuadros y pegarlos en tu sistema.',
@@ -707,7 +747,7 @@ fi</code>
                 navNews: 'Novetats', navInstall: 'Instal·lació', navContact: 'Contacte', languageLabel: 'Idioma', support: 'Suport',
                 updateAvailable: 'Actualització disponible', heroTitle: 'Portal de Descàrregues QGisce', heroDescription: 'Repositori oficial de versions per a la integració QGIS-GISCE. Accedeix a les eines, correccions i millores de rendiment més recents.', downloadVersion: 'Descarrega la v1.3.0',
                 changelog: 'Registre de canvis', versionNews: 'Novetats de la versió v1.3.0',
-                versionTableTitle: 'Últimes Versions Disponibles', thVersion: 'Versió', thStatus: 'Estat', thCompatibility: 'Compatibilitat', statusStable: 'Estable / Actual',
+                versionTableTitle: 'Última versió disponible', thVersion: 'Versió', thStatus: 'Estat', thCompatibility: 'Compatibilitat', statusStable: 'Estable / Actual',
                 observability: "Compatibilitat amb QGIS", featureSentry: "Compatibilitat amb QGIS 3.44 LTR, mantenint el suport per a QGIS 3.34.",
                 bugfixes: "Estabilitat del connector", featureGeometry: "Correccions d’estabilitat en iniciar i desactivar QGISCE.",
                 performance: "Desament al Linux", featureDatabase: "Es corregeixen problemes en obrir el primer diàleg per desar un projecte al Linux.",
@@ -723,6 +763,19 @@ fi</code>
                 winPluginStep1: '<strong>Neteja prèvia</strong> <em>(en cas de tenir una versió anterior)</em>: Desinstal·la el connector actual des del gestor. Elimina la carpeta <code>qgisce</code> a la ruta <code>%APPDATA%\\QGIS\\QGIS3\\profiles\\default\\python\\plugins\\</code> si existeix.',
                 winPluginStep2: '<strong>Desplegament:</strong> Executa el fitxer <code>.exe</code> descarregat i segueix les instruccions.',
                 winPluginStep3: '<strong>Activació:</strong> Reinicia QGIS. Vés a <strong>Complements > Administra i instal·la complements</strong> i verifica que QGisce estigui marcat com a actiu.',
+                previousHighlights: "Millores destacades de versions anteriors",
+                previousHighlight1: "Creació de projectes sense plantilla, amb el sistema de coordenades de l’ERP.",
+                previousHighlight2: "Reconstrucció automàtica del catàleg de capes en obrir projectes sense plantilla.",
+                previousHighlight3: "En reobrir un projecte, es recupera la sincronització i es bloqueja l’edició fins que acaba la càrrega.",
+                previousHighlight4: "Es mantenen l’ordre de les capes i els mapes base en recarregar el catàleg.",
+                previousHighlight5: "Es conserven les llegendes i els temes de mapa en reconstruir el catàleg.",
+                previousHighlight6: "Es conserven les composicions d’impressió en reconstruir el catàleg.",
+                previousHighlight7: "Es mantenen els ajustos de digitalització en reconstruir el catàleg.",
+                previousHighlight8: "Es millora la gestió d’errors en desar canvis a l’ERP.",
+                previousHighlight9: "La neteja automàtica ja no amaga els errors de sincronització.",
+                previousHighlight10: "Es corregeix un error provocat per un índex de camp obsolet.",
+                previousHighlight11: "S’evita un error quan una eina no té nom.",
+                previousHighlight12: "Es corregeixen nodes penjants i errors d’unicitat en les geometries de topologia.",
                 previousVersions: 'Versions Anteriors',
                 zipPackage: 'Paquet ZIP (.zip)', installGuide: 'Guia d\'instal·lació', seeBelow: 'Veure punt següent',
                 ubuntuIntro: 'Segueix aquests senzills passos per instal·lar l\'última versió de QGIS. Només hauràs de copiar les ordres que hi ha als requadres i enganxar-les al teu sistema.',
