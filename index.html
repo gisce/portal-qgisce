@@ -100,7 +100,7 @@
 
     <div class="bg-canopy text-white py-[10px] px-4 text-center w-full">
         <p class="text-[13px] md:text-[14px] font-normal leading-tight">
-            <span data-i18n="latestVersion">Última versión disponible:</span> <strong>v1.2.11</strong> <span class="mx-2 opacity-60">|</span> <span data-i18n="compatibleWith">QGIS mínimo: 3.34</span> <span class="mx-2 opacity-60"></span>
+            <span data-i18n="latestVersion">Última versión disponible:</span> <strong>v1.3.0</strong> <span class="mx-2 opacity-60">|</span> <span data-i18n="compatibleWith">QGIS mínimo: 3.34</span> <span class="mx-2 opacity-60"></span>
         </p>
     </div>
 
@@ -150,7 +150,7 @@
             </p>
             <a href="#instalacion" class="inline-flex items-center justify-center bg-mint-pulse text-white px-[24px] py-[16px] rounded-btn text-[15px] font-medium hover:bg-mint-pulse-light transition-all gap-2 shadow-md">
                 <i data-lucide="download" class="w-5 h-5"></i>
-                <span data-i18n="downloadVersion">Descargar v1.2.11</span>
+                <span data-i18n="downloadVersion">Descargar v1.3.0</span>
             </a>
         </div>
     </header>
@@ -164,7 +164,7 @@
                         <span data-i18n="changelog">Registro de cambios</span>
                     </span>
                     <h2 class="text-[36px] font-light text-ink leading-[1.15] tracking-heading">
-                        <span data-i18n="versionNews">Novedades de la versión v1.2.11</span>
+                        <span data-i18n="versionNews">Novedades de la versión v1.3.0</span>
                     </h2>
                 </div>
             </div>
@@ -185,7 +185,7 @@
                         </thead>
                         <tbody>
                             <tr class="border-t border-sage-mist">
-                                <td class="px-6 py-4 text-[15px] font-medium text-bark">v1.2.11</td>
+                                <td class="px-6 py-4 text-[15px] font-medium text-bark">v1.3.0</td>
                                 <td class="px-6 py-4">
                                     <span class="inline-flex items-center gap-2 text-[14px] font-medium text-canopy">
                                         <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
@@ -208,16 +208,12 @@
                         <i data-lucide="activity" class="w-6 h-6"></i>
                     </div>
                     <h3 class="text-[20px] font-medium text-bark leading-[1.29] mb-4">
-                        <span data-i18n="observability">Formularios y sincronización</span>
+                        <span data-i18n="observability">Compatibilidad con QGIS</span>
                     </h3>
                     <ul class="text-[16px] text-slate leading-[1.5] flex-grow space-y-3 list-none p-0 m-0">
                         <li class="flex items-start gap-3">
                             <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureSentry">Se corrigen casos en los que no se abría el formulario de un elemento recién creado en la sesión por un error al cargar un proyecto genérico de QGIS guardado anteriormente.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureSession">Al reabrir un proyecto, la edición de las capas gestionadas espera a que termine la sincronización.</span>
+                            <span data-i18n="featureSentry">Compatibilidad con QGIS 3.44 LTR, manteniendo el soporte para QGIS 3.34.</span>
                         </li>
                     </ul>
                 </div>
@@ -228,32 +224,12 @@
                         <i data-lucide="shield-check" class="w-6 h-6"></i>
                     </div>
                     <h3 class="text-[20px] font-medium text-bark leading-[1.29] mb-4">
-                        <span data-i18n="bugfixes">Proyectos y catálogo</span>
+                        <span data-i18n="bugfixes">Estabilidad del plugin</span>
                     </h3>
                     <ul class="text-[16px] text-slate leading-[1.5] flex-grow space-y-3 list-none p-0 m-0">
                         <li class="flex items-start gap-3">
                             <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureGeometry">Los proyectos nuevos ya no necesitan plantilla: usan el sistema de coordenadas del ERP.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureNodes">El catálogo de capas se reconstruye automáticamente.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureTools">Al reabrir un proyecto, se recupera la conexión de las capas gestionadas.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureLogging">El catálogo se actualiza con las capas vigentes en el ERP.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureWarning">Se conservan los temas de mapa.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureWidgets">Se conservan las composiciones de impresión.</span>
+                            <span data-i18n="featureGeometry">Correcciones de estabilidad al iniciar y desactivar QGISCE.</span>
                         </li>
                     </ul>
                 </div>
@@ -264,24 +240,12 @@
                         <i data-lucide="zap" class="w-6 h-6"></i>
                     </div>
                     <h3 class="text-[20px] font-medium text-bark leading-[1.29] mb-4">
-                        <span data-i18n="performance">Configuración y guardado</span>
+                        <span data-i18n="performance">Guardado en Linux</span>
                     </h3>
                     <ul class="text-[16px] text-slate leading-[1.5] flex-grow space-y-3 list-none p-0 m-0">
                         <li class="flex items-start gap-3">
                             <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureDatabase">Se mantienen el orden de las capas y los mapas base al recargar el catálogo.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureForms">Se mejora el manejo de errores al guardar cambios en el ERP.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureDependencies">Se mantienen las leyendas al reconstruir el catálogo.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-5 h-5 text-mint-pulse shrink-0 mt-0.5"></i>
-                            <span data-i18n="featureNextgis">Se conservan los ajustes de digitalización.</span>
+                            <span data-i18n="featureDatabase">Se corrigen problemas al abrir el diálogo inicial para guardar un proyecto en Linux.</span>
                         </li>
                     </ul>
                 </div>
@@ -332,10 +296,10 @@
                                 </thead>
                                 <tbody>
                                     <tr class="border-t border-sage-mist bg-sheet-white">
-                                        <td class="px-4 py-4 text-[15px] font-medium text-bark">QGisce Plugin v1.2.11</td>
+                                        <td class="px-4 py-4 text-[15px] font-medium text-bark">QGisce Plugin v1.3.0</td>
                                         <td class="px-4 py-4 text-[15px] text-slate" data-i18n="executable">Ejecutable (.exe)</td>
                                         <td class="px-4 py-4">
-                                            <a href="./qgisce-installer-v1.2.11.exe" download="qgisce-installer-v1.2.11.exe" class="inline-flex items-center gap-2 bg-canopy text-white px-[16px] py-[8px] rounded-btn text-[13px] font-medium hover:bg-mint-pulse-light transition-colors">
+                                            <a href="./qgisce-installer-v1.3.0.exe" download="qgisce-installer-v1.3.0.exe" class="inline-flex items-center gap-2 bg-canopy text-white px-[16px] py-[8px] rounded-btn text-[13px] font-medium hover:bg-mint-pulse-light transition-colors">
                                                 <i data-lucide="download" class="w-4 h-4"></i>
                                                 <span data-i18n="download">Descargar</span>
                                             </a>
@@ -421,6 +385,12 @@
                         <div class="px-[32px] md:px-[48px] pb-8 border-t border-sage-mist pt-6">
                             <ul class="text-[15px] text-slate space-y-3 list-none p-0 m-0">
                                 <li class="flex items-center justify-between gap-4 flex-wrap">
+                                    <span class="font-medium text-bark">v1.2.11</span>
+                                    <a href="./qgisce-installer-v1.2.11.exe" download="qgisce-installer-v1.2.11.exe" class="inline-flex items-center gap-2 text-canopy hover:opacity-80 font-medium text-[14px]">
+                                        <i data-lucide="download" class="w-4 h-4"></i> <span data-i18n="download">Descargar</span>
+                                    </a>
+                                </li>
+                                <li class="flex items-center justify-between gap-4 flex-wrap">
                                     <span class="font-medium text-bark">v1.2.10</span>
                                     <a href="./qgisce-installer-v1.2.10.exe" download="qgisce-installer-v1.2.10.exe" class="inline-flex items-center gap-2 text-canopy hover:opacity-80 font-medium text-[14px]">
                                         <i data-lucide="download" class="w-4 h-4"></i> <span data-i18n="download">Descargar</span>
@@ -463,10 +433,10 @@
                                 </thead>
                                 <tbody>
                                     <tr class="border-t border-sage-mist bg-sheet-white">
-                                        <td class="px-4 py-4 text-[15px] font-medium text-bark">QGisce Plugin v1.2.11</td>
+                                        <td class="px-4 py-4 text-[15px] font-medium text-bark">QGisce Plugin v1.3.0</td>
                                         <td class="px-4 py-4 text-[15px] text-slate" data-i18n="zipPackage">Paquete ZIP (.zip)</td>
                                         <td class="px-4 py-4">
-                                            <a href="./qgisce-v1.2.11.zip" download="qgisce-v1.2.11.zip" class="inline-flex items-center gap-2 bg-canopy text-white px-[16px] py-[8px] rounded-btn text-[13px] font-medium hover:bg-mint-pulse-light transition-colors">
+                                            <a href="./qgisce-v1.3.0.zip" download="qgisce-v1.3.0.zip" class="inline-flex items-center gap-2 bg-canopy text-white px-[16px] py-[8px] rounded-btn text-[13px] font-medium hover:bg-mint-pulse-light transition-colors">
                                                 <i data-lucide="download" class="w-4 h-4"></i>
                                                 <span data-i18n="download">Descargar</span>
                                             </a>
@@ -612,6 +582,12 @@ fi</code>
                         <div class="px-[32px] md:px-[48px] pb-8 border-t border-sage-mist pt-6">
                             <ul class="text-[15px] text-slate space-y-3 list-none p-0 m-0">
                                 <li class="flex items-center justify-between gap-4 flex-wrap">
+                                    <span class="font-medium text-bark">v1.2.11</span>
+                                    <a href="./qgisce-v1.2.11.zip" download="qgisce-v1.2.11.zip" class="inline-flex items-center gap-2 text-canopy hover:opacity-80 font-medium text-[14px]">
+                                        <i data-lucide="download" class="w-4 h-4"></i> <span data-i18n="download">Descargar</span>
+                                    </a>
+                                </li>
+                                <li class="flex items-center justify-between gap-4 flex-wrap">
                                     <span class="font-medium text-bark">v1.2.10</span>
                                     <a href="./qgisce-v1.2.10.zip" download="qgisce-v1.2.10.zip" class="inline-flex items-center gap-2 text-canopy hover:opacity-80 font-medium text-[14px]">
                                         <i data-lucide="download" class="w-4 h-4"></i> <span data-i18n="download">Descargar</span>
@@ -679,12 +655,12 @@ fi</code>
             es: {
                 pageTitle: 'Portal de Descargas QGisce - GISCE', latestVersion: 'Última versión disponible:', compatibleWith: 'QGIS mínimo: 3.34',
                 navNews: 'Novedades', navInstall: 'Instalación', navContact: 'Contacto', languageLabel: 'Idioma', support: 'Soporte',
-                updateAvailable: 'Actualización Disponible', heroTitle: 'Portal de Descargas QGisce', heroDescription: 'Repositorio oficial de versiones para la integración QGIS-GISCE. Accede a las herramientas, correcciones y mejoras de rendimiento más recientes.', downloadVersion: 'Descargar v1.2.11',
-                changelog: 'Registro de cambios', versionNews: 'Novedades de la versión v1.2.11',
+                updateAvailable: 'Actualización Disponible', heroTitle: 'Portal de Descargas QGisce', heroDescription: 'Repositorio oficial de versiones para la integración QGIS-GISCE. Accede a las herramientas, correcciones y mejoras de rendimiento más recientes.', downloadVersion: 'Descargar v1.3.0',
+                changelog: 'Registro de cambios', versionNews: 'Novedades de la versión v1.3.0',
                 versionTableTitle: 'Últimas Versiones Disponibles', thVersion: 'Versión', thStatus: 'Estado', thCompatibility: 'Compatibilidad', statusStable: 'Estable / Actual',
-                observability: "Formularios y sincronización", featureSentry: "Se corrigen casos en los que no se abría el formulario de un elemento recién creado en la sesión por un error al cargar un proyecto genérico de QGIS guardado anteriormente.", featureSession: "Al reabrir un proyecto, la edición de las capas gestionadas espera a que termine la sincronización.",
-                bugfixes: "Proyectos y catálogo", featureGeometry: "Los proyectos nuevos ya no necesitan plantilla: usan el sistema de coordenadas del ERP.", featureNodes: "El catálogo de capas se reconstruye automáticamente.", featureTools: "Al reabrir un proyecto, se recupera la conexión de las capas gestionadas.", featureLogging: "El catálogo se actualiza con las capas vigentes en el ERP.", featureWarning: "Se conservan los temas de mapa.", featureWidgets: "Se conservan las composiciones de impresión.",
-                performance: "Configuración y guardado", featureDatabase: "Se mantienen el orden de las capas y los mapas base al recargar el catálogo.", featureForms: "Se mejora el manejo de errores al guardar cambios en el ERP.", featureDependencies: "Se mantienen las leyendas al reconstruir el catálogo.", featureNextgis: "Se conservan los ajustes de digitalización.",
+                observability: "Compatibilidad con QGIS", featureSentry: "Compatibilidad con QGIS 3.44 LTR, manteniendo el soporte para QGIS 3.34.",
+                bugfixes: "Estabilidad del plugin", featureGeometry: "Correcciones de estabilidad al iniciar y desactivar QGISCE.",
+                performance: "Guardado en Linux", featureDatabase: "Se corrigen problemas al abrir el diálogo inicial para guardar un proyecto en Linux.",
                 installDownloads: 'Instalación y descargas', choosePlatform: 'Elige tu plataforma', mainPackages: 'Paquetes Principales',
                 thComponent: 'Componente', thType: 'Tipo', thLink: 'Enlace',
                 executable: 'Ejecutable (.exe)', download: 'Descargar', officialInstaller: 'Instalador Oficial (.msi)', downloadQgis: 'Bajar de QGIS',
@@ -729,12 +705,12 @@ fi</code>
             ca: {
                 pageTitle: 'Portal de Descàrregues QGisce - GISCE', latestVersion: 'Última versió disponible:', compatibleWith: 'QGIS mínim: 3.34',
                 navNews: 'Novetats', navInstall: 'Instal·lació', navContact: 'Contacte', languageLabel: 'Idioma', support: 'Suport',
-                updateAvailable: 'Actualització disponible', heroTitle: 'Portal de Descàrregues QGisce', heroDescription: 'Repositori oficial de versions per a la integració QGIS-GISCE. Accedeix a les eines, correccions i millores de rendiment més recents.', downloadVersion: 'Descarrega la v1.2.11',
-                changelog: 'Registre de canvis', versionNews: 'Novetats de la versió v1.2.11',
+                updateAvailable: 'Actualització disponible', heroTitle: 'Portal de Descàrregues QGisce', heroDescription: 'Repositori oficial de versions per a la integració QGIS-GISCE. Accedeix a les eines, correccions i millores de rendiment més recents.', downloadVersion: 'Descarrega la v1.3.0',
+                changelog: 'Registre de canvis', versionNews: 'Novetats de la versió v1.3.0',
                 versionTableTitle: 'Últimes Versions Disponibles', thVersion: 'Versió', thStatus: 'Estat', thCompatibility: 'Compatibilitat', statusStable: 'Estable / Actual',
-                observability: "Formularis i sincronització", featureSentry: "Es corregeixen casos en què no s’obria el formulari d’un element acabat de crear a la sessió per un error en carregar un projecte genèric de QGIS desat anteriorment.", featureSession: "En reobrir un projecte, l’edició de les capes gestionades espera que acabi la sincronització.",
-                bugfixes: "Projectes i catàleg", featureGeometry: "Els projectes nous ja no necessiten plantilla: fan servir el sistema de coordenades de l’ERP.", featureNodes: "El catàleg de capes es reconstrueix automàticament.", featureTools: "En reobrir un projecte, es recupera la connexió de les capes gestionades.", featureLogging: "El catàleg s’actualitza amb les capes vigents a l’ERP.", featureWarning: "Es conserven els temes de mapa.", featureWidgets: "Es conserven les composicions d’impressió.",
-                performance: "Configuració i desament", featureDatabase: "Es mantenen l’ordre de les capes i els mapes base en recarregar el catàleg.", featureForms: "Es millora la gestió d’errors en desar canvis a l’ERP.", featureDependencies: "Es mantenen les llegendes en reconstruir el catàleg.", featureNextgis: "Es conserven els ajustos de digitalització.",
+                observability: "Compatibilitat amb QGIS", featureSentry: "Compatibilitat amb QGIS 3.44 LTR, mantenint el suport per a QGIS 3.34.",
+                bugfixes: "Estabilitat del connector", featureGeometry: "Correccions d’estabilitat en iniciar i desactivar QGISCE.",
+                performance: "Desament al Linux", featureDatabase: "Es corregeixen problemes en obrir el primer diàleg per desar un projecte al Linux.",
                 installDownloads: 'Instal·lació i descàrregues', choosePlatform: 'Tria la teva plataforma', mainPackages: 'Paquets Principals',
                 thComponent: 'Component', thType: 'Tipus', thLink: 'Enllaç',
                 executable: 'Executable (.exe)', download: 'Descarrega', officialInstaller: 'Instal·lador oficial (.msi)', downloadQgis: 'Descarrega de QGIS',
